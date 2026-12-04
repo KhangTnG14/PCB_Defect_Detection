@@ -1,0 +1,67 @@
+2026-12-01 12:38:42 | INFO | CFG: {'DATASET_DIR': '/kaggle/input/datasets/nttan28/dspcbsd-yolo-split/dspcbsd_yolo_split42/dspcbsd_yolo', 'DATA_YAML': '/kaggle/input/datasets/nttan28/dspcbsd-yolo-split/dspcbsd_yolo_split42/dspcbsd_yolo/data.yaml', 'BASE': 'yolo11n.pt', 'IMGSZ': 640, 'EPOCHS': 10, 'BATCH': 16, 'SEED': 42, 'WORKERS': 2, 'DEVICE': 0, 'PATIENCE': 25, 'TRAIN_EXTRA': {'cos_lr': True}, 'RUN_NAME': 'yolo11n_ablation', 'PROJECT': '/kaggle/working/runs_abl', 'OUT_DIR': '/kaggle/working/results_abl'}
+2026-12-01 12:46:48 | INFO | epoch 1 | 473.1s | mAP50=0.4249 | mAP50-95=0.2283 | gpu=2.2GB
+2026-12-01 12:47:52 | INFO | epoch 2 | 63.5s | mAP50=0.5130 | mAP50-95=0.2710 | gpu=2.3GB
+2026-12-01 12:48:55 | INFO | epoch 3 | 63.3s | mAP50=0.5765 | mAP50-95=0.2918 | gpu=2.3GB
+2026-12-01 12:49:58 | INFO | epoch 4 | 63.1s | mAP50=0.5320 | mAP50-95=0.2718 | gpu=2.3GB
+2026-12-01 12:51:01 | INFO | epoch 5 | 63.2s | mAP50=0.6863 | mAP50-95=0.3638 | gpu=2.3GB
+2026-12-01 12:52:04 | INFO | epoch 6 | 63.2s | mAP50=0.6932 | mAP50-95=0.3878 | gpu=2.3GB
+2026-12-01 12:53:08 | INFO | epoch 7 | 63.3s | mAP50=0.7452 | mAP50-95=0.4137 | gpu=2.3GB
+2026-12-01 12:54:10 | INFO | epoch 8 | 62.7s | mAP50=0.7920 | mAP50-95=0.4449 | gpu=2.3GB
+2026-12-01 12:55:14 | INFO | epoch 9 | 63.4s | mAP50=0.8105 | mAP50-95=0.4677 | gpu=2.3GB
+2026-12-01 12:56:17 | INFO | epoch 10 | 63.6s | mAP50=0.8219 | mAP50-95=0.4762 | gpu=2.3GB
+2026-12-01 12:57:00 | INFO | 0_base | val mAP50-95 = 0.4734 | 1.74 phút/epoch
+2026-12-01 12:59:11 | INFO | epoch 1 | 130.6s | mAP50=0.3854 | mAP50-95=0.2094 | gpu=4.2GB
+2026-12-01 13:00:54 | INFO | epoch 2 | 103.4s | mAP50=0.4966 | mAP50-95=0.2664 | gpu=4.2GB
+2026-12-01 13:02:38 | INFO | epoch 3 | 103.2s | mAP50=0.5677 | mAP50-95=0.2835 | gpu=4.2GB
+2026-12-01 13:04:21 | INFO | epoch 4 | 103.2s | mAP50=0.6130 | mAP50-95=0.3210 | gpu=4.2GB
+2026-12-01 13:06:04 | INFO | epoch 5 | 103.0s | mAP50=0.6580 | mAP50-95=0.3386 | gpu=4.2GB
+2026-12-01 13:07:47 | INFO | epoch 6 | 103.0s | mAP50=0.7294 | mAP50-95=0.4083 | gpu=4.2GB
+2026-12-01 13:09:30 | INFO | epoch 7 | 103.1s | mAP50=0.7580 | mAP50-95=0.4182 | gpu=4.2GB
+2026-12-01 13:11:13 | INFO | epoch 8 | 102.9s | mAP50=0.7844 | mAP50-95=0.4455 | gpu=4.2GB
+2026-12-01 13:12:56 | INFO | epoch 9 | 102.8s | mAP50=0.7975 | mAP50-95=0.4572 | gpu=4.2GB
+2026-12-01 13:14:39 | INFO | epoch 10 | 102.9s | mAP50=0.8118 | mAP50-95=0.4730 | gpu=4.2GB
+2026-12-01 13:15:21 | INFO | 1_p2 | val mAP50-95 = 0.4723 | 1.76 phút/epoch
+2026-12-01 13:16:54 | INFO | epoch 1 | 93.1s | mAP50=0.4162 | mAP50-95=0.2145 | gpu=4.2GB
+2026-12-01 13:18:00 | INFO | epoch 2 | 66.0s | mAP50=0.4796 | mAP50-95=0.2575 | gpu=4.2GB
+2026-12-01 13:19:07 | INFO | epoch 3 | 66.4s | mAP50=0.5608 | mAP50-95=0.2869 | gpu=4.2GB
+2026-12-01 13:20:13 | INFO | epoch 4 | 66.3s | mAP50=0.6321 | mAP50-95=0.3312 | gpu=4.2GB
+2026-12-01 13:21:20 | INFO | epoch 5 | 66.7s | mAP50=0.6922 | mAP50-95=0.3695 | gpu=4.2GB
+2026-12-01 13:22:26 | INFO | epoch 6 | 66.2s | mAP50=0.7172 | mAP50-95=0.3980 | gpu=4.2GB
+2026-12-01 13:23:32 | INFO | epoch 7 | 66.3s | mAP50=0.7543 | mAP50-95=0.4220 | gpu=4.2GB
+2026-12-01 13:24:38 | INFO | epoch 8 | 66.2s | mAP50=0.7908 | mAP50-95=0.4483 | gpu=4.2GB
+2026-12-01 13:25:44 | INFO | epoch 9 | 66.0s | mAP50=0.8072 | mAP50-95=0.4646 | gpu=4.2GB
+2026-12-01 13:26:51 | INFO | epoch 10 | 66.2s | mAP50=0.8185 | mAP50-95=0.4762 | gpu=4.2GB
+2026-12-01 13:27:24 | INFO | 2_cbam | val mAP50-95 = 0.4739 | 1.15 phút/epoch
+2026-12-01 13:28:56 | INFO | epoch 1 | 91.6s | mAP50=0.4272 | mAP50-95=0.2307 | gpu=4.2GB
+2026-12-01 13:30:01 | INFO | epoch 2 | 65.1s | mAP50=0.5076 | mAP50-95=0.2735 | gpu=4.2GB
+2026-12-01 13:31:06 | INFO | epoch 3 | 64.9s | mAP50=0.5476 | mAP50-95=0.2806 | gpu=4.2GB
+2026-12-01 13:32:11 | INFO | epoch 4 | 65.0s | mAP50=0.5922 | mAP50-95=0.3144 | gpu=4.2GB
+2026-12-01 13:33:16 | INFO | epoch 5 | 64.9s | mAP50=0.6906 | mAP50-95=0.3700 | gpu=4.2GB
+2026-12-01 13:34:22 | INFO | epoch 6 | 65.7s | mAP50=0.7167 | mAP50-95=0.3830 | gpu=4.2GB
+2026-12-01 13:35:26 | INFO | epoch 7 | 64.8s | mAP50=0.7359 | mAP50-95=0.4065 | gpu=4.2GB
+2026-12-01 13:36:31 | INFO | epoch 8 | 64.8s | mAP50=0.7780 | mAP50-95=0.4377 | gpu=4.2GB
+2026-12-01 13:37:36 | INFO | epoch 9 | 64.7s | mAP50=0.7893 | mAP50-95=0.4514 | gpu=4.2GB
+2026-12-01 13:38:41 | INFO | epoch 10 | 64.8s | mAP50=0.8086 | mAP50-95=0.4657 | gpu=4.2GB
+2026-12-01 13:39:14 | INFO | 3_nwd | val mAP50-95 = 0.4657 | 1.13 phút/epoch
+2026-12-01 13:40:45 | INFO | epoch 1 | 91.3s | mAP50=0.4534 | mAP50-95=0.2397 | gpu=4.2GB
+2026-12-01 13:41:50 | INFO | epoch 2 | 65.1s | mAP50=0.5164 | mAP50-95=0.2710 | gpu=4.2GB
+2026-12-01 13:42:55 | INFO | epoch 3 | 64.8s | mAP50=0.5961 | mAP50-95=0.3027 | gpu=4.2GB
+2026-12-01 13:44:00 | INFO | epoch 4 | 64.9s | mAP50=0.6311 | mAP50-95=0.3369 | gpu=4.2GB
+2026-12-01 13:45:05 | INFO | epoch 5 | 65.1s | mAP50=0.6700 | mAP50-95=0.3610 | gpu=4.2GB
+2026-12-01 13:46:10 | INFO | epoch 6 | 65.2s | mAP50=0.7185 | mAP50-95=0.3954 | gpu=4.2GB
+2026-12-01 13:47:15 | INFO | epoch 7 | 65.0s | mAP50=0.7524 | mAP50-95=0.4206 | gpu=4.2GB
+2026-12-01 13:48:20 | INFO | epoch 8 | 64.8s | mAP50=0.7917 | mAP50-95=0.4490 | gpu=4.2GB
+2026-12-01 13:49:25 | INFO | epoch 9 | 64.8s | mAP50=0.8029 | mAP50-95=0.4610 | gpu=4.2GB
+2026-12-01 13:50:30 | INFO | epoch 10 | 65.0s | mAP50=0.8214 | mAP50-95=0.4794 | gpu=4.2GB
+2026-12-01 13:51:03 | INFO | 3b_nwd_r02 | val mAP50-95 = 0.4765 | 1.13 phút/epoch
+2026-12-01 13:53:25 | INFO | epoch 1 | 138.1s | mAP50=0.3780 | mAP50-95=0.1947 | gpu=4.3GB
+2026-12-01 13:55:17 | INFO | epoch 2 | 112.0s | mAP50=0.4561 | mAP50-95=0.2371 | gpu=4.3GB
+2026-12-01 13:57:08 | INFO | epoch 3 | 111.3s | mAP50=0.4954 | mAP50-95=0.2544 | gpu=4.3GB
+2026-12-01 13:59:00 | INFO | epoch 4 | 111.3s | mAP50=0.5556 | mAP50-95=0.2857 | gpu=4.3GB
+2026-12-01 14:00:51 | INFO | epoch 5 | 111.0s | mAP50=0.6521 | mAP50-95=0.3421 | gpu=4.3GB
+2026-12-01 14:02:42 | INFO | epoch 6 | 111.1s | mAP50=0.6997 | mAP50-95=0.3857 | gpu=4.3GB
+2026-12-01 14:04:33 | INFO | epoch 7 | 110.9s | mAP50=0.7449 | mAP50-95=0.4014 | gpu=4.3GB
+2026-12-01 14:06:24 | INFO | epoch 8 | 111.1s | mAP50=0.7817 | mAP50-95=0.4414 | gpu=4.3GB
+2026-12-01 14:08:15 | INFO | epoch 9 | 111.0s | mAP50=0.8018 | mAP50-95=0.4560 | gpu=4.3GB
+2026-12-01 14:10:06 | INFO | epoch 10 | 111.0s | mAP50=0.8107 | mAP50-95=0.4696 | gpu=4.3GB
+2026-12-01 14:10:49 | INFO | 4_combo_p2_cbam_nwd | val mAP50-95 = 0.4653 | 1.90 phút/epoch

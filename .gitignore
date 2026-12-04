@@ -1,0 +1,56 @@
+
+# =====================================
+# Python
+# =====================================
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.pyc
+
+# =====================================
+# Environment
+# =====================================
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# =====================================
+# Dataset - không push dữ liệu gốc
+# =====================================
+datasets/
+data/
+raw_data/
+
+# =====================================
+# Model weights - lưu riêng Google Drive
+# =====================================
+*.pt
+*.pth
+*.onnx
+
+# =====================================
+# Training temporary files
+# =====================================
+*.cache
+**/optimizer.pt
+**/events.out.tfevents*
+
+# Training visualization images
+**/train_batch*.jpg
+**/val_batch*.jpg
+
+# =====================================
+# Experiment tracking
+# =====================================
+wandb/
+mlruns/
+runs/
+
+# =====================================
+# OS files
+# =====================================
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,7 @@
+Model,Step,P,R,F1,mAP50,mAP50-95,Delta_mAP50_95_val,FPS,Params(M)
+yolo11s_base10_ablation_s42,"(0) Baseline YOLO11s (10ep, cos_lr=True)",0.8077,0.7472,0.7763,0.8274,0.4797,0.0,58.32,9.43
+yolo11s_p2_ablation_s42,(1) +P2 (High-Res Head 160x160),0.7826,0.7349,0.758,0.791,0.4436,-0.0361,45.98,9.45
+yolo11s_cbam_ablation_s42,(2) +Attention (CBAM in Neck),0.7762,0.7429,0.7591,0.8087,0.458,-0.0218,55.15,9.47
+yolo11s_nwd_ablation_s42,(3) +Small-Object Loss (NWD-WIoU),0.824,0.7296,0.774,0.827,0.4798,0.0001,56.29,9.43
+yolo11s_proposed_ablation_s42,(4) Combined (+P2 + CBAM + NWD-WIoU),0.7453,0.7589,0.752,0.8028,0.4545,-0.0252,45.35,9.5
+yolo11s_640_s42 (Full 50ep Stage 2 Ref),(Ref) Baseline YOLO11s (50 epochs Stage 2),0.8154,0.8105,0.8129,0.8552,0.5132,,58.31,9.43

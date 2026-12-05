@@ -1,0 +1,2 @@
+Model,P,R,F1,mAP50,mAP50-95,FPS,Params(M)
+yolo11s_proposed_nwd_640_s42,0.8215,0.8167,0.8191,0.8586,0.5111,57.79,9.43

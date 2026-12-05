@@ -1,0 +1,25 @@
+{
+  "model": "C_baseline",
+  "split": "val",
+  "checkpoint": "/kaggle/working/B_Stage4/baseline_reference/yolo11n_640_s42_best.pt",
+  "checkpoint_sha256": "2f067ab3ed1f736d7bf89ac6543e07d9498701d02f31cf111bf8378f8dbc2ac5",
+  "precision": 0.8021741242920406,
+  "recall": 0.8025574003397916,
+  "f1": 0.8023657165443551,
+  "mAP50": 0.8494966591734676,
+  "mAP50-95": 0.5073258711179304,
+  "parameters": 2606827,
+  "eval_config": {
+    "imgsz": 640,
+    "batch": 16,
+    "device": 0,
+    "workers": 2,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "half": false,
+    "rect": true,
+    "augment": false
+  },
+  "ultralytics": "8.4.218"
+}

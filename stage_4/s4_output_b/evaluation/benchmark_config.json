@@ -1,0 +1,23 @@
+{
+  "predict": {
+    "imgsz": 640,
+    "batch": 1,
+    "device": 0,
+    "conf": 0.25,
+    "iou": 0.7,
+    "max_det": 300,
+    "half": false,
+    "rect": false,
+    "augment": false,
+    "verbose": false,
+    "save": false
+  },
+  "warmup": 10,
+  "repeats": 3,
+  "split": "val",
+  "seed": 42,
+  "images": 50,
+  "ram_preloaded": true,
+  "cuda_sync": true,
+  "ultralytics": "8.4.218"
+}

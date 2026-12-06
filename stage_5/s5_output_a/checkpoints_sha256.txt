@@ -1,0 +1,4 @@
+# Official locked checkpoints (excluded from Git per .gitignore; stored on Google Drive / Handoff ZIPs)
+e87e3ac4252189bb67281ca3413ff2e45676d2594960ac5c5adc21aea27f3771  yolov8s_640_s42_best.pt
+8742eceb9073d9538ec01be3dc73affdfcd78bf7e9bf60a6362177afc16a9c9c  yolo11s_640_s42_best.pt
+1b25c43bfecfb5473968ec05f0eba646bd260ff7017627c3cc8e46e43ed2be58  yolo11s_proposed_nwd_640_s42_best.pt

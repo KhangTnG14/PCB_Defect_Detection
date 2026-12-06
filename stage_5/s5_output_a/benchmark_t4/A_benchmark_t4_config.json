@@ -1,0 +1,19 @@
+{
+  "GPU": "Tesla T4",
+  "Ultralytics": "8.4.218",
+  "PyTorch": "2.11.0+cu130",
+  "CUDA": "13.0",
+  "Image_size": 640,
+  "Batch": 1,
+  "Precision": "FP32",
+  "Rect": false,
+  "Warmup": 10,
+  "Repeats": 3,
+  "Images": 50,
+  "Seed": 42,
+  "Split": "validation",
+  "Confidence": 0.25,
+  "IoU": 0.7,
+  "Max_det": 300,
+  "Timing": "End-to-end (preprocess + inference + postprocess), excluding disk I/O, with torch.cuda.synchronize()"
+}
